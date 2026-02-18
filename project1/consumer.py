@@ -1,4 +1,3 @@
-from calendar import c
 import pika
 
 connec_prams = pika.ConnectionParameters(
